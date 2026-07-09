@@ -1,0 +1,6 @@
+data/shopee-product-matching/
+artifacts/checkpoints/
+artifacts/cache/
+artifacts/*.zip
+__pycache__/
+*.pyc
